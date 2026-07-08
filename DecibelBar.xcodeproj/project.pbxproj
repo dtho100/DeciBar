@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DECB0000000000000000003D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000003 /* AppDelegate.swift */; };
+		DECB0000000000000000003E /* DecibelBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000004 /* DecibelBarApp.swift */; };
+		DECB0000000000000000003F /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000005 /* WindowManager.swift */; };
+		DECB00000000000000000040 /* AudioDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000007 /* AudioDevice.swift */; };
+		DECB00000000000000000041 /* DailySummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000008 /* DailySummary.swift */; };
+		DECB00000000000000000042 /* DeviceSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000009 /* DeviceSummary.swift */; };
+		DECB00000000000000000043 /* LoudnessZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000000A /* LoudnessZone.swift */; };
+		DECB00000000000000000044 /* NoiseReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000000B /* NoiseReading.swift */; };
+		DECB00000000000000000045 /* AudioMeteringEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000000E /* AudioMeteringEngine.swift */; };
+		DECB00000000000000000046 /* MicrophonePermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000000F /* MicrophonePermission.swift */; };
+		DECB00000000000000000047 /* AudioDeviceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000011 /* AudioDeviceMonitor.swift */; };
+		DECB00000000000000000048 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000013 /* NotificationManager.swift */; };
+		DECB00000000000000000049 /* CSVExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000015 /* CSVExporter.swift */; };
+		DECB0000000000000000004A /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000016 /* PersistenceController.swift */; };
+		DECB0000000000000000004B /* ReadingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000017 /* ReadingStore.swift */; };
+		DECB0000000000000000004C /* SummaryCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000018 /* SummaryCalculator.swift */; };
+		DECB0000000000000000004D /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000001A /* AppInfo.swift */; };
+		DECB0000000000000000004E /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000001B /* Formatters.swift */; };
+		DECB0000000000000000004F /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000001C /* LaunchAtLogin.swift */; };
+		DECB00000000000000000050 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000001D /* Preferences.swift */; };
+		DECB00000000000000000051 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000001E /* SettingsStore.swift */; };
+		DECB00000000000000000052 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000020 /* DashboardViewModel.swift */; };
+		DECB00000000000000000053 /* NoiseMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000021 /* NoiseMonitor.swift */; };
+		DECB00000000000000000054 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000022 /* SettingsViewModel.swift */; };
+		DECB00000000000000000055 /* DeviceComparisonChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000025 /* DeviceComparisonChart.swift */; };
+		DECB00000000000000000056 /* TimelineChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000026 /* TimelineChart.swift */; };
+		DECB00000000000000000057 /* WeeklyHeatmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000027 /* WeeklyHeatmap.swift */; };
+		DECB00000000000000000058 /* WeeklyHistoryChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000028 /* WeeklyHistoryChart.swift */; };
+		DECB00000000000000000059 /* CircularGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002A /* CircularGauge.swift */; };
+		DECB0000000000000000005A /* DeviceBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002B /* DeviceBadge.swift */; };
+		DECB0000000000000000005B /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002C /* EmptyStateView.swift */; };
+		DECB0000000000000000005C /* LevelBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002D /* LevelBar.swift */; };
+		DECB0000000000000000005D /* SectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002E /* SectionCard.swift */; };
+		DECB0000000000000000005E /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000002F /* StatCard.swift */; };
+		DECB0000000000000000005F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000031 /* DashboardView.swift */; };
+		DECB00000000000000000060 /* DeviceStatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000032 /* DeviceStatCard.swift */; };
+		DECB00000000000000000061 /* PermissionBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000033 /* PermissionBanner.swift */; };
+		DECB00000000000000000062 /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000035 /* MenuBarContentView.swift */; };
+		DECB00000000000000000063 /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000036 /* MenuBarLabel.swift */; };
+		DECB00000000000000000064 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DECB00000000000000000038 /* SettingsView.swift */; };
+		DECB00000000000000000065 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DECB0000000000000000003A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DECB00000000000000000066 /* DecibelBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DecibelBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DECB00000000000000000003 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000004 /* DecibelBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DecibelBarApp.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000005 /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WindowManager.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000007 /* AudioDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioDevice.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000008 /* DailySummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DailySummary.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000009 /* DeviceSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceSummary.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000000A /* LoudnessZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoudnessZone.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000000B /* NoiseReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NoiseReading.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000000E /* AudioMeteringEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioMeteringEngine.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000000F /* MicrophonePermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MicrophonePermission.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000011 /* AudioDeviceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioDeviceMonitor.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000013 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationManager.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000015 /* CSVExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CSVExporter.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000016 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PersistenceController.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000017 /* ReadingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReadingStore.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000018 /* SummaryCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SummaryCalculator.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000001A /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppInfo.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000001B /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Formatters.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000001C /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LaunchAtLogin.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000001D /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Preferences.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000001E /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsStore.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000020 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardViewModel.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000021 /* NoiseMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NoiseMonitor.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000022 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsViewModel.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000025 /* DeviceComparisonChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceComparisonChart.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000026 /* TimelineChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimelineChart.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000027 /* WeeklyHeatmap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeeklyHeatmap.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000028 /* WeeklyHistoryChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeeklyHistoryChart.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002A /* CircularGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CircularGauge.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002B /* DeviceBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceBadge.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002C /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EmptyStateView.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002D /* LevelBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LevelBar.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002E /* SectionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SectionCard.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000002F /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatCard.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000031 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000032 /* DeviceStatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceStatCard.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000033 /* PermissionBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PermissionBanner.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000035 /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MenuBarContentView.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000036 /* MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MenuBarLabel.swift"; sourceTree = "<group>"; };
+		DECB00000000000000000038 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		DECB0000000000000000003A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		DECB0000000000000000003B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		DECB0000000000000000003C /* DecibelBar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "DecibelBar.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DECB0000000000000000006D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DECB00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000002 /* App */,
+				DECB00000000000000000006 /* Models */,
+				DECB00000000000000000039 /* Resources */,
+				DECB0000000000000000000C /* Services */,
+				DECB00000000000000000019 /* Utilities */,
+				DECB0000000000000000001F /* ViewModels */,
+				DECB00000000000000000023 /* Views */,
+				DECB00000000000000000067 /* Products */,
+			);
+			path = "DecibelBar";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000003 /* AppDelegate.swift */,
+				DECB00000000000000000004 /* DecibelBarApp.swift */,
+				DECB00000000000000000005 /* WindowManager.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000007 /* AudioDevice.swift */,
+				DECB00000000000000000008 /* DailySummary.swift */,
+				DECB00000000000000000009 /* DeviceSummary.swift */,
+				DECB0000000000000000000A /* LoudnessZone.swift */,
+				DECB0000000000000000000B /* NoiseReading.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000039 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DECB0000000000000000003A /* Assets.xcassets */,
+				DECB0000000000000000003C /* DecibelBar.entitlements */,
+				DECB0000000000000000003B /* Info.plist */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		DECB0000000000000000000C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DECB0000000000000000000D /* AudioEngine */,
+				DECB00000000000000000010 /* DeviceMonitor */,
+				DECB00000000000000000012 /* Notifications */,
+				DECB00000000000000000014 /* Persistence */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		DECB0000000000000000000D /* AudioEngine */ = {
+			isa = PBXGroup;
+			children = (
+				DECB0000000000000000000E /* AudioMeteringEngine.swift */,
+				DECB0000000000000000000F /* MicrophonePermission.swift */,
+			);
+			path = "AudioEngine";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000010 /* DeviceMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000011 /* AudioDeviceMonitor.swift */,
+			);
+			path = "DeviceMonitor";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000012 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000013 /* NotificationManager.swift */,
+			);
+			path = "Notifications";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000014 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000015 /* CSVExporter.swift */,
+				DECB00000000000000000016 /* PersistenceController.swift */,
+				DECB00000000000000000017 /* ReadingStore.swift */,
+				DECB00000000000000000018 /* SummaryCalculator.swift */,
+			);
+			path = "Persistence";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000019 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				DECB0000000000000000001A /* AppInfo.swift */,
+				DECB0000000000000000001B /* Formatters.swift */,
+				DECB0000000000000000001C /* LaunchAtLogin.swift */,
+				DECB0000000000000000001D /* Preferences.swift */,
+				DECB0000000000000000001E /* SettingsStore.swift */,
+			);
+			path = "Utilities";
+			sourceTree = "<group>";
+		};
+		DECB0000000000000000001F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000020 /* DashboardViewModel.swift */,
+				DECB00000000000000000021 /* NoiseMonitor.swift */,
+				DECB00000000000000000022 /* SettingsViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000023 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000024 /* Charts */,
+				DECB00000000000000000029 /* Components */,
+				DECB00000000000000000030 /* Dashboard */,
+				DECB00000000000000000034 /* MenuBar */,
+				DECB00000000000000000037 /* Settings */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000024 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000025 /* DeviceComparisonChart.swift */,
+				DECB00000000000000000026 /* TimelineChart.swift */,
+				DECB00000000000000000027 /* WeeklyHeatmap.swift */,
+				DECB00000000000000000028 /* WeeklyHistoryChart.swift */,
+			);
+			path = "Charts";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000029 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				DECB0000000000000000002A /* CircularGauge.swift */,
+				DECB0000000000000000002B /* DeviceBadge.swift */,
+				DECB0000000000000000002C /* EmptyStateView.swift */,
+				DECB0000000000000000002D /* LevelBar.swift */,
+				DECB0000000000000000002E /* SectionCard.swift */,
+				DECB0000000000000000002F /* StatCard.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000030 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000031 /* DashboardView.swift */,
+				DECB00000000000000000032 /* DeviceStatCard.swift */,
+				DECB00000000000000000033 /* PermissionBanner.swift */,
+			);
+			path = "Dashboard";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000034 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000035 /* MenuBarContentView.swift */,
+				DECB00000000000000000036 /* MenuBarLabel.swift */,
+			);
+			path = "MenuBar";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000037 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000038 /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		DECB00000000000000000067 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DECB00000000000000000066 /* DecibelBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DECB00000000000000000069 /* DecibelBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DECB0000000000000000006F /* Build configuration list for PBXNativeTarget "DecibelBar" */;
+			buildPhases = (
+				DECB0000000000000000006B /* Sources */,
+				DECB0000000000000000006D /* Frameworks */,
+				DECB0000000000000000006C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DecibelBar;
+			productName = DecibelBar;
+			productReference = DECB00000000000000000066 /* DecibelBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DECB0000000000000000006A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					DECB00000000000000000069 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = DECB0000000000000000006E /* Build configuration list for PBXProject "DecibelBar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DECB00000000000000000001;
+			productRefGroup = DECB00000000000000000067 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DECB00000000000000000069 /* DecibelBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DECB0000000000000000006C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DECB00000000000000000065 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DECB0000000000000000006B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DECB0000000000000000003D /* AppDelegate.swift in Sources */,
+				DECB0000000000000000003E /* DecibelBarApp.swift in Sources */,
+				DECB0000000000000000003F /* WindowManager.swift in Sources */,
+				DECB00000000000000000040 /* AudioDevice.swift in Sources */,
+				DECB00000000000000000041 /* DailySummary.swift in Sources */,
+				DECB00000000000000000042 /* DeviceSummary.swift in Sources */,
+				DECB00000000000000000043 /* LoudnessZone.swift in Sources */,
+				DECB00000000000000000044 /* NoiseReading.swift in Sources */,
+				DECB00000000000000000045 /* AudioMeteringEngine.swift in Sources */,
+				DECB00000000000000000046 /* MicrophonePermission.swift in Sources */,
+				DECB00000000000000000047 /* AudioDeviceMonitor.swift in Sources */,
+				DECB00000000000000000048 /* NotificationManager.swift in Sources */,
+				DECB00000000000000000049 /* CSVExporter.swift in Sources */,
+				DECB0000000000000000004A /* PersistenceController.swift in Sources */,
+				DECB0000000000000000004B /* ReadingStore.swift in Sources */,
+				DECB0000000000000000004C /* SummaryCalculator.swift in Sources */,
+				DECB0000000000000000004D /* AppInfo.swift in Sources */,
+				DECB0000000000000000004E /* Formatters.swift in Sources */,
+				DECB0000000000000000004F /* LaunchAtLogin.swift in Sources */,
+				DECB00000000000000000050 /* Preferences.swift in Sources */,
+				DECB00000000000000000051 /* SettingsStore.swift in Sources */,
+				DECB00000000000000000052 /* DashboardViewModel.swift in Sources */,
+				DECB00000000000000000053 /* NoiseMonitor.swift in Sources */,
+				DECB00000000000000000054 /* SettingsViewModel.swift in Sources */,
+				DECB00000000000000000055 /* DeviceComparisonChart.swift in Sources */,
+				DECB00000000000000000056 /* TimelineChart.swift in Sources */,
+				DECB00000000000000000057 /* WeeklyHeatmap.swift in Sources */,
+				DECB00000000000000000058 /* WeeklyHistoryChart.swift in Sources */,
+				DECB00000000000000000059 /* CircularGauge.swift in Sources */,
+				DECB0000000000000000005A /* DeviceBadge.swift in Sources */,
+				DECB0000000000000000005B /* EmptyStateView.swift in Sources */,
+				DECB0000000000000000005C /* LevelBar.swift in Sources */,
+				DECB0000000000000000005D /* SectionCard.swift in Sources */,
+				DECB0000000000000000005E /* StatCard.swift in Sources */,
+				DECB0000000000000000005F /* DashboardView.swift in Sources */,
+				DECB00000000000000000060 /* DeviceStatCard.swift in Sources */,
+				DECB00000000000000000061 /* PermissionBanner.swift in Sources */,
+				DECB00000000000000000062 /* MenuBarContentView.swift in Sources */,
+				DECB00000000000000000063 /* MenuBarLabel.swift in Sources */,
+				DECB00000000000000000064 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DECB00000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					DEBUG,
+					"$(inherited)",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DECB00000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DECB00000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DecibelBar/Resources/DecibelBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DecibelBar/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.decibelbar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		DECB00000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DecibelBar/Resources/DecibelBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DecibelBar/Resources/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.decibelbar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DECB0000000000000000006E /* Build configuration list for PBXProject "DecibelBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DECB00000000000000000070 /* Debug */,
+				DECB00000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DECB0000000000000000006F /* Build configuration list for PBXNativeTarget "DecibelBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DECB00000000000000000072 /* Debug */,
+				DECB00000000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DECB0000000000000000006A /* Project object */;
+}
