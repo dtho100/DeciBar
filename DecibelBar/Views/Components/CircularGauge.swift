@@ -75,8 +75,8 @@ struct CircularGauge: View {
             let angle = startAngle + .degrees(trackFraction * 360 * thresholdFraction)
             let center = CGPoint(x: geo.size.width / 2, y: geo.size.height / 2)
             let point = CGPoint(
-                x: center.x + radius * cos(angle.radians),
-                y: center.y + radius * sin(angle.radians)
+                x: center.x + radius * cos(CGFloat(angle.radians)),
+                y: center.y + radius * sin(CGFloat(angle.radians))
             )
             Capsule()
                 .fill(Color.primary.opacity(0.55))
